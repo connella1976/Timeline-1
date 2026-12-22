@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Information Timeline: From Breaking News to Established Knowledge</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div>
+        <h1 class="site-title">The Information Timeline</h1>
+        <p class="site-subtitle">From Breaking News to Established Knowledge</p>
+      </div>
+
+      <button
+        id="why-matters-btn"
+        type="button"
+        aria-expanded="false"
+        aria-controls="why-matters-panel"
+        class="why-matters-btn"
+      >
+        <span>Why this matters</span>
+        <svg id="why-matters-chevron" class="chevron-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- Collapsible Rationale Panel -->
+    <div id="why-matters-panel" class="why-matters-panel hidden">
+      <div class="container why-matters-inner">
+        <h2 class="why-matters-heading">Why Understanding the Information Timeline Matters</h2>
+        <div class="rationale-grid">
+          <div class="rationale-card">
+            <h3>Match sources to assignments</h3>
+            <p>Recognise why a breaking social media post cannot replace a peer-reviewed study in an essay, while a book will not capture yesterday's policy change.</p>
+          </div>
+          <div class="rationale-card">
+            <h3>Anticipate source availability</h3>
+            <p>Avoid wasting time searching academic databases for peer-reviewed papers on a brand-new event that has not yet cleared publication.</p>
+          </div>
+          <div class="rationale-card">
+            <h3>Calibrate your scrutiny</h3>
+            <p>Apply lighter checks to settled, peer-reviewed scholarship and much heavier lateral reading to rapid, unverified formats.</p>
+          </div>
+          <div class="rationale-card">
+            <h3>Navigate AI-era information</h3>
+            <p>Spot where generative AI may amplify early speculation, synthetic media, or unverified summaries—and trace claims back to primary sources.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="container main-content">
+
+    <!-- Timeline Track -->
+    <section aria-label="Information Timeline Stages" class="timeline-section">
+      <div class="track-header">
+        <p class="track-instruction">Select a stage (or use Left / Right arrow keys)</p>
+        <span id="stage-counter" class="stage-counter">Stage 1 of 7</span>
+      </div>
+
+      <!-- 7 Stage Selector Cards -->
+      <div id="timeline-track" class="timeline-track" role="tablist" aria-label="Timeline stages">
+        <!-- Populated by script.js -->
+      </div>
+
+      <!-- 7-Segment Colour Legend Bar -->
+      <div id="colour-legend" class="colour-legend" aria-hidden="true">
+        <!-- Populated by script.js -->
+      </div>
+      <div class="legend-labels">
+        <span>Seconds</span>
+        <span>Hours–Days</span>
+        <span>Weeks–Months</span>
+        <span>Years</span>
+      </div>
+    </section>
+
+    <!-- Active Stage Detail Panel -->
+    <section id="stage-detail" class="stage-detail" aria-live="polite">
+      <!-- Populated by script.js -->
+    </section>
+
+    <!-- Prev / Next Navigation -->
+    <div class="stage-nav">
+      <button id="prev-stage-btn" type="button" class="nav-btn">
+        <svg class="nav-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" />
+        </svg>
+        <span>Previous stage</span>
+      </button>
+
+      <button id="next-stage-btn" type="button" class="nav-btn">
+        <span>Next stage</span>
+        <svg class="nav-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+        </svg>
+      </button>
+    </div>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>The Information Timeline Learning Object</span>
+      <span>Tip: Use your keyboard Left (&larr;) and Right (&rarr;) arrow keys to move between stages.</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
